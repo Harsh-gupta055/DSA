@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0869-reordered-power-of-2](https://github.com/Harsh-gupta055/DSA/tree/master/0869-reordered-power-of-2) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Harsh-gupta055/DSA/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Harsh-gupta055/DSA/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1492-the-kth-factor-of-n](https://github.com/Harsh-gupta055/DSA/tree/master/1492-the-kth-factor-of-n) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/Harsh-gupta055/DSA/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Harsh-gupta055/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Euclidean Algorithm
@@ -405,4 +406,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Harsh-gupta055/DSA/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [1492-the-kth-factor-of-n](https://github.com/Harsh-gupta055/DSA/tree/master/1492-the-kth-factor-of-n) |
+## Prime Factorization
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/Harsh-gupta055/DSA/tree/master/1492-the-kth-factor-of-n) |
 <!---LeetCode Topics End-->
