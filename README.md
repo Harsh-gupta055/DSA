@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2706-buy-two-chocolates](https://github.com/Harsh-gupta055/DSA/tree/master/2706-buy-two-chocolates) |
 | [2733-neither-minimum-nor-maximum](https://github.com/Harsh-gupta055/DSA/tree/master/2733-neither-minimum-nor-maximum) |
 | [2740-find-the-value-of-the-partition](https://github.com/Harsh-gupta055/DSA/tree/master/2740-find-the-value-of-the-partition) |
+| [2748-number-of-beautiful-pairs](https://github.com/Harsh-gupta055/DSA/tree/master/2748-number-of-beautiful-pairs) |
 | [2784-check-if-array-is-good](https://github.com/Harsh-gupta055/DSA/tree/master/2784-check-if-array-is-good) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Harsh-gupta055/DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2860-happy-students](https://github.com/Harsh-gupta055/DSA/tree/master/2860-happy-students) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1492-the-kth-factor-of-n](https://github.com/Harsh-gupta055/DSA/tree/master/1492-the-kth-factor-of-n) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/Harsh-gupta055/DSA/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1952-three-divisors](https://github.com/Harsh-gupta055/DSA/tree/master/1952-three-divisors) |
+| [2748-number-of-beautiful-pairs](https://github.com/Harsh-gupta055/DSA/tree/master/2748-number-of-beautiful-pairs) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Harsh-gupta055/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Euclidean Algorithm
 |  |
@@ -206,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1221-split-a-string-in-balanced-strings](https://github.com/Harsh-gupta055/DSA/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Harsh-gupta055/DSA/tree/master/1657-determine-if-two-strings-are-close) |
 | [2248-intersection-of-multiple-arrays](https://github.com/Harsh-gupta055/DSA/tree/master/2248-intersection-of-multiple-arrays) |
+| [2748-number-of-beautiful-pairs](https://github.com/Harsh-gupta055/DSA/tree/master/2748-number-of-beautiful-pairs) |
 ## Sorting
 |  |
 | ------- |
@@ -304,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2465-number-of-distinct-averages](https://github.com/Harsh-gupta055/DSA/tree/master/2465-number-of-distinct-averages) |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/Harsh-gupta055/DSA/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/Harsh-gupta055/DSA/tree/master/2491-divide-players-into-teams-of-equal-skill) |
+| [2748-number-of-beautiful-pairs](https://github.com/Harsh-gupta055/DSA/tree/master/2748-number-of-beautiful-pairs) |
 | [2784-check-if-array-is-good](https://github.com/Harsh-gupta055/DSA/tree/master/2784-check-if-array-is-good) |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/Harsh-gupta055/DSA/tree/master/2840-check-if-strings-can-be-made-equal-with-operations-ii) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Harsh-gupta055/DSA/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
@@ -410,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Harsh-gupta055/DSA/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1492-the-kth-factor-of-n](https://github.com/Harsh-gupta055/DSA/tree/master/1492-the-kth-factor-of-n) |
 | [1952-three-divisors](https://github.com/Harsh-gupta055/DSA/tree/master/1952-three-divisors) |
+| [2748-number-of-beautiful-pairs](https://github.com/Harsh-gupta055/DSA/tree/master/2748-number-of-beautiful-pairs) |
 ## Prime Factorization
 |  |
 | ------- |
