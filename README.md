@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1492-the-kth-factor-of-n](https://github.com/Harsh-gupta055/DSA/tree/master/1492-the-kth-factor-of-n) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/Harsh-gupta055/DSA/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1952-three-divisors](https://github.com/Harsh-gupta055/DSA/tree/master/1952-three-divisors) |
+| [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Harsh-gupta055/DSA/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [2748-number-of-beautiful-pairs](https://github.com/Harsh-gupta055/DSA/tree/master/2748-number-of-beautiful-pairs) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Harsh-gupta055/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Euclidean Algorithm
@@ -395,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2154-keep-multiplying-found-values-by-two](https://github.com/Harsh-gupta055/DSA/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Harsh-gupta055/DSA/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/Harsh-gupta055/DSA/tree/master/2500-delete-greatest-value-in-each-row) |
+| [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Harsh-gupta055/DSA/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [2679-sum-in-a-matrix](https://github.com/Harsh-gupta055/DSA/tree/master/2679-sum-in-a-matrix) |
 | [2974-minimum-number-game](https://github.com/Harsh-gupta055/DSA/tree/master/2974-minimum-number-game) |
 | [3842-toggle-light-bulbs](https://github.com/Harsh-gupta055/DSA/tree/master/3842-toggle-light-bulbs) |
@@ -414,14 +416,25 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Harsh-gupta055/DSA/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1492-the-kth-factor-of-n](https://github.com/Harsh-gupta055/DSA/tree/master/1492-the-kth-factor-of-n) |
 | [1952-three-divisors](https://github.com/Harsh-gupta055/DSA/tree/master/1952-three-divisors) |
+| [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Harsh-gupta055/DSA/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [2748-number-of-beautiful-pairs](https://github.com/Harsh-gupta055/DSA/tree/master/2748-number-of-beautiful-pairs) |
 ## Prime Factorization
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/Harsh-gupta055/DSA/tree/master/1492-the-kth-factor-of-n) |
 | [1952-three-divisors](https://github.com/Harsh-gupta055/DSA/tree/master/1952-three-divisors) |
+| [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Harsh-gupta055/DSA/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 ## Sieve Theory
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/Harsh-gupta055/DSA/tree/master/1952-three-divisors) |
+| [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Harsh-gupta055/DSA/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
+## Primality Test
+|  |
+| ------- |
+| [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Harsh-gupta055/DSA/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Harsh-gupta055/DSA/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 <!---LeetCode Topics End-->
