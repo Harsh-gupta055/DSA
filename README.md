@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/Harsh-gupta055/DSA/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3074-apple-redistribution-into-boxes](https://github.com/Harsh-gupta055/DSA/tree/master/3074-apple-redistribution-into-boxes) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Harsh-gupta055/DSA/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3591-check-if-any-element-has-prime-frequency](https://github.com/Harsh-gupta055/DSA/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Harsh-gupta055/DSA/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Harsh-gupta055/DSA/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/Harsh-gupta055/DSA/tree/master/3731-find-missing-elements) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Harsh-gupta055/DSA/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [2748-number-of-beautiful-pairs](https://github.com/Harsh-gupta055/DSA/tree/master/2748-number-of-beautiful-pairs) |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Harsh-gupta055/DSA/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
+| [3591-check-if-any-element-has-prime-frequency](https://github.com/Harsh-gupta055/DSA/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Harsh-gupta055/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Euclidean Algorithm
 |  |
@@ -212,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1657-determine-if-two-strings-are-close](https://github.com/Harsh-gupta055/DSA/tree/master/1657-determine-if-two-strings-are-close) |
 | [2248-intersection-of-multiple-arrays](https://github.com/Harsh-gupta055/DSA/tree/master/2248-intersection-of-multiple-arrays) |
 | [2748-number-of-beautiful-pairs](https://github.com/Harsh-gupta055/DSA/tree/master/2748-number-of-beautiful-pairs) |
+| [3591-check-if-any-element-has-prime-frequency](https://github.com/Harsh-gupta055/DSA/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Sorting
 |  |
 | ------- |
@@ -313,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2748-number-of-beautiful-pairs](https://github.com/Harsh-gupta055/DSA/tree/master/2748-number-of-beautiful-pairs) |
 | [2784-check-if-array-is-good](https://github.com/Harsh-gupta055/DSA/tree/master/2784-check-if-array-is-good) |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/Harsh-gupta055/DSA/tree/master/2840-check-if-strings-can-be-made-equal-with-operations-ii) |
+| [3591-check-if-any-element-has-prime-frequency](https://github.com/Harsh-gupta055/DSA/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Harsh-gupta055/DSA/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3731-find-missing-elements](https://github.com/Harsh-gupta055/DSA/tree/master/3731-find-missing-elements) |
 | [3842-toggle-light-bulbs](https://github.com/Harsh-gupta055/DSA/tree/master/3842-toggle-light-bulbs) |
@@ -422,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Harsh-gupta055/DSA/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [2748-number-of-beautiful-pairs](https://github.com/Harsh-gupta055/DSA/tree/master/2748-number-of-beautiful-pairs) |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Harsh-gupta055/DSA/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
+| [3591-check-if-any-element-has-prime-frequency](https://github.com/Harsh-gupta055/DSA/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Prime Factorization
 |  |
 | ------- |
