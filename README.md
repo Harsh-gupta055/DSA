@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Harsh-gupta055/DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2418-sort-the-people](https://github.com/Harsh-gupta055/DSA/tree/master/2418-sort-the-people) |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/Harsh-gupta055/DSA/tree/master/2840-check-if-strings-can-be-made-equal-with-operations-ii) |
+| [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Harsh-gupta055/DSA/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1952-three-divisors](https://github.com/Harsh-gupta055/DSA/tree/master/1952-three-divisors) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Harsh-gupta055/DSA/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [2748-number-of-beautiful-pairs](https://github.com/Harsh-gupta055/DSA/tree/master/2748-number-of-beautiful-pairs) |
+| [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Harsh-gupta055/DSA/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Harsh-gupta055/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Euclidean Algorithm
 |  |
@@ -399,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Harsh-gupta055/DSA/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [2679-sum-in-a-matrix](https://github.com/Harsh-gupta055/DSA/tree/master/2679-sum-in-a-matrix) |
 | [2974-minimum-number-game](https://github.com/Harsh-gupta055/DSA/tree/master/2974-minimum-number-game) |
+| [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Harsh-gupta055/DSA/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3842-toggle-light-bulbs](https://github.com/Harsh-gupta055/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
@@ -418,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1952-three-divisors](https://github.com/Harsh-gupta055/DSA/tree/master/1952-three-divisors) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Harsh-gupta055/DSA/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 | [2748-number-of-beautiful-pairs](https://github.com/Harsh-gupta055/DSA/tree/master/2748-number-of-beautiful-pairs) |
+| [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Harsh-gupta055/DSA/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 ## Prime Factorization
 |  |
 | ------- |
@@ -437,4 +441,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Harsh-gupta055/DSA/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
+## Combinatorics
+|  |
+| ------- |
+| [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Harsh-gupta055/DSA/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 <!---LeetCode Topics End-->
