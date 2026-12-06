@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Harsh-gupta055/DSA/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Harsh-gupta055/DSA/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Harsh-gupta055/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/Harsh-gupta055/DSA/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 ## Euclidean Algorithm
 |  |
 | ------- |
@@ -427,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2748-number-of-beautiful-pairs](https://github.com/Harsh-gupta055/DSA/tree/master/2748-number-of-beautiful-pairs) |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Harsh-gupta055/DSA/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Harsh-gupta055/DSA/tree/master/3591-check-if-any-element-has-prime-frequency) |
+| [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/Harsh-gupta055/DSA/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 ## Prime Factorization
 |  |
 | ------- |
