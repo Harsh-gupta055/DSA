@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/Harsh-gupta055/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/Harsh-gupta055/DSA/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0682-baseball-game](https://github.com/Harsh-gupta055/DSA/tree/master/0682-baseball-game) |
+| [0724-find-pivot-index](https://github.com/Harsh-gupta055/DSA/tree/master/0724-find-pivot-index) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Harsh-gupta055/DSA/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0867-transpose-matrix](https://github.com/Harsh-gupta055/DSA/tree/master/0867-transpose-matrix) |
 | [0877-stone-game](https://github.com/Harsh-gupta055/DSA/tree/master/0877-stone-game) |
@@ -420,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/Harsh-gupta055/DSA/tree/master/0724-find-pivot-index) |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/Harsh-gupta055/DSA/tree/master/1508-range-sum-of-sorted-subarray-sums) |
 | [2587-rearrange-array-to-maximize-prefix-score](https://github.com/Harsh-gupta055/DSA/tree/master/2587-rearrange-array-to-maximize-prefix-score) |
 ## Game Theory
